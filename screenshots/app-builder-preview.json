@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Kiln",
+      "hasCanvas": false,
+      "bodyTextLen": 1730,
+      "bodyTextHash": "28ee0474b5527e49b44f06a9431602442998e684d91226847e5493242125695d",
+      "bodyTextPrefix": "IDENTITY SETS Kiln No frames yet One photo in. Eight new photogr",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Kiln",
+      "hasCanvas": false,
+      "bodyTextLen": 1645,
+      "bodyTextHash": "d323161eeebd5fb8ef852e442580938aad5433ddbe327165b44493512c3cb64e",
+      "bodyTextPrefix": "IDENTITY SETS Kiln No frames yet One photo in. Eight new photogr",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
